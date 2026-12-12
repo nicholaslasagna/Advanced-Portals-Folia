@@ -11,7 +11,7 @@ buildscript {
     dependencies {
         // Only needed if you have custom Gradle scripts that require these
         classpath "org.apache.httpcomponents:httpmime:4.5.13"
-        classpath "com.google.code.gson:gson:2.8.6"
+        classpath "com.google.code.gson:gson:2.8.9"
         classpath "org.apache.httpcomponents:httpclient:4.5.13"
     }
 }
